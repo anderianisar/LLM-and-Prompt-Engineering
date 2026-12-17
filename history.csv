@@ -1,0 +1,5 @@
+week,facts_correct,retrieval_recall,agent_task_success,eval_questions,note
+9,1.0,,,21,prompt v3 on 18 fact questions; facts came from a 7-line sheet in the prompt
+10,0.931,0.966,,37,27/29 facts; recall@4 28/29
+11,,,1.0,27,9 tasks x 3 runs; facts and recall not re-measured
+12,,,,37,fill from the Week 12 evaluation in the notebook
