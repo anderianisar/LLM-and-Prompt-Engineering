@@ -1,0 +1,7 @@
+streamlit>=1.40
+openai>=1.50
+pypdf>=5.0
+sentence-transformers>=3.0
+numpy
+pandas
+matplotlib
